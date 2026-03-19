@@ -1,0 +1,16 @@
+﻿# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Node
+node_modules/
+
+# OS
+Thumbs.db
+.DS_Store
